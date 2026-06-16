@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service Packages | Freelancer</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <style>
+        :root {
+            --primary-color: #0d6efd;
+            --accent-color: #6610f2;
+        }
+        .card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: none;
+            border-radius: 15px;
+        }
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        .premium-card {
+            border: 2px solid var(--accent-color);
+        }
+        .feature-list {
+            list-style: none;
+            padding-left: 0;
+        }
+        .feature-list li {
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+        }
+        .feature-list i {
+            color: #198754;
+            margin-right: 10px;
+        }
+        .badge-exclusive {
+            background-color: var(--accent-color);
+            position: absolute;
+            top: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+    </style>
+</head>
+<body class="bg-light">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <img src="/dev.jpg" alt="Logo" class="me-2 rounded shadow-sm" style="width: 50px;height: auto;">
+                <span class="fw-bold">DEV/DESIGN</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+        </div>
+    </nav>
+
+    <header class="py-5 text-center bg-white border-bottom">
+        <div class="container">
+            <h1 class="display-4 fw-bold">Ready to scale your project?</h1>
+            <p class="lead text-muted">Choose the perfect development package for your needs.</p>
+        </div>
+    </header>
+
+    <section id="pricing" class="py-5">
+        <div class="container">
+            <div class="row g-4 justify-content-center">
+                
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 shadow-sm p-4">
+                        <div class="text-center mb-4">
+                            <h3 class="fw-bold">Static Web</h3>
+                            <div class="h4 fw-bold my-3 text-primary">Starting from 10,000 ETB</div>
+                            <p class="text-muted">Perfect for portfolios & landing pages</p>
+                        </div>
+                        <ul class="feature-list mb-4">
+                            <li><i class="bi bi-check-circle-fill"></i> Responsive HTML/CSS/JS</li>
+                            <li><i class="bi bi-check-circle-fill"></i> Modern Design UI</li>
+                            <li><i class="bi bi-check-circle-fill"></i> SEO Optimization</li>
+                            <li><i class="bi bi-check-circle-fill"></i> Portfolio Listing</li>
+                            <li><i class="bi bi-check-circle-fill"></i> Contact Form</li>
+                            <li class="text-muted"><i class="bi bi-x-circle"></i> No Database</li>
+                        </ul>
+                        <div class="mt-auto">
+                            <button class="btn btn-outline-primary w-100 py-2">Get Started</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 shadow premium-card p-4">
+                        <span class="badge badge-exclusive rounded-pill px-3 py-2">Recommended</span>
+                        <div class="text-center mb-4">
+                            <h3 class="fw-bold">Fullstack web</h3>
+                            <div class="h4 fw-bold my-3 text-primary">Starting from 20,000 ETB</div>
+                            <p class="text-muted">Complete business automation solution</p>
+                        </div>
+                        <ul class="feature-list mb-4">
+                            <li><i class="bi bi-check-circle-fill"></i> Auth System (Sign in/Up)</li>
+                            <li><i class="bi bi-check-circle-fill"></i> Dynamic Portfolio & CMS</li>
+                            <li><i class="bi bi-check-circle-fill"></i> <strong>Stripe & Chapa</strong> Payments</li>
+                            <li><i class="bi bi-check-circle-fill"></i> Zoom Live Scheduling</li>
+                            <li><i class="bi bi-check-circle-fill"></i> Admin Order Management</li>
+                            <li><i class="bi bi-check-circle-fill"></i> Custom API & Database</li>
+                        </ul>
+                        <div class="mt-auto">
+                            <button class="btn btn-primary w-100 py-2 shadow-sm">Scale Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 shadow-sm p-4">
+                        <div class="text-center mb-4">
+                            <h3 class="fw-bold">Mobile App</h3>
+                            <div class="h4 fw-bold my-3 text-primary">Starting from 35,000 ETB</div>
+                            <p class="text-muted">Cross-platform Android & iOS apps</p>
+                        </div>
+                        <ul class="feature-list mb-4">
+                            <li><i class="bi bi-check-circle-fill"></i> React Native Framework</li>
+                            <li><i class="bi bi-check-circle-fill"></i> Android & iOS Deployment</li>
+                            <li><i class="bi bi-check-circle-fill"></i> Smooth Native UI/UX</li>
+                            <li><i class="bi bi-check-circle-fill"></i> Push Notifications</li>
+                            <li><i class="bi bi-check-circle-fill"></i> API & Backend Integration</li>
+                            <li><i class="bi bi-check-circle-fill"></i> Offline Cache Support</li>
+                        </ul>
+                        <div class="mt-auto">
+                            <button class="btn btn-outline-primary w-100 py-2">Build App</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 shadow-sm p-4">
+                        <div class="text-center mb-4">
+                            <h3 class="fw-bold">Web Management</h3>
+                            <div class="h4 fw-bold my-3 text-primary">8,000 ETB / month</div>
+                            <p class="text-muted">Hassle-free maintenance & updates</p>
+                        </div>
+                        <ul class="feature-list mb-4">
+                            <li><i class="bi bi-check-circle-fill"></i> 24/7 Server Monitoring</li>
+                            <li><i class="bi bi-check-circle-fill"></i> Regular Security Backups</li>
+                            <li><i class="bi bi-check-circle-fill"></i> Bug Fixes & Content Updates</li>
+                            <li><i class="bi bi-check-circle-fill"></i> Speed & SEO Performance</li>
+                            <li><i class="bi bi-check-circle-fill"></i> Monthly Progress Report</li>
+                        </ul>
+                        <div class="mt-auto">
+                            <button class="btn btn-outline-primary w-100 py-2">Subscribe</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-4 bg-dark text-white text-center">
+        <div class="container">
+            <p class="mb-0 small opacity-75">&copy; 2026 DevDesign Studio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
